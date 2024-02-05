@@ -1,0 +1,1 @@
+# Medidas de seguridad para proteger RDP
