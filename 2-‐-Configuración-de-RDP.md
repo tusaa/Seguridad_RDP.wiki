@@ -15,3 +15,14 @@ Todos estos pasos de pueden realizar por línea de comandos.
 ```
 reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f
 ```
+### Crear un usuario
+
+```
+net user Bill Passw0rd /add
+```
+
+### Añadir el usuario al grupo de Escritorio remoto
+
+CMD: `net localgroup "Remote Desktop Users" Bill /add`
+
+Powershell: `Add-LocalGroupMember -Group "Remote Desktop Users" -Member Bill`
