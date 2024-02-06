@@ -12,6 +12,8 @@ En esta wiki se recopila información y recursos sobre los ataques y las medidas
 
 1. **[ATAQUES A RDP](4-‐-Ataques-a-RDP)**. Explicación y demostraciones de los diferentes ataques al protocolo RDP.
 
-1. **[MEDIDAS DE SEGURIDAD PARA RDP](5-‐-Medidas-de-seguridad-para-RDP)**. Medidas que se pueden implementar para proteger o mitigar los ataques a RDP.
+1. **[FORENSE DE RDP](5-‐-Forense-de-RDP)**. Detección de ataques a RDP con el visor de eventos y otros artefactos.
+
+1. **[MEDIDAS DE SEGURIDAD PARA RDP](6-‐-Medidas-de-seguridad-para-RDP)**. Medidas que se pueden implementar para proteger o mitigar los ataques a RDP.
 
 
