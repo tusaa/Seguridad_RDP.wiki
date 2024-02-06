@@ -12,3 +12,11 @@ En la búsqueda con Google utilizaremos el parámetro _ext_ para indicar que bus
 
 
 Bibliografía;   García García, C., Martín, V., & González, P. (2021). Hacking Windows : ataques a sistemas y redes Microsoft (2a ed. ampl. y act.). 0xWord.
+
+## Enumeración con nmap
+
+Búsqueda de servidores con el servicio RDP a la escucha (en el puerto por defecto 3389);
+
+```
+nmap -A -Pn -p 3389 192.168.0.0/24
+```
