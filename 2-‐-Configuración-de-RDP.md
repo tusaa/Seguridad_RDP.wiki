@@ -28,3 +28,20 @@ CMD: `net localgroup "Remote Desktop Users" Bill /add`
 Powershell: `Add-LocalGroupMember -Group "Remote Desktop Users" -Member Bill`
 
 WMI: `PATH WIN32_TSPermissionsSetting.TerminalName="RDP-TCP" call AddAccount "<dominio>\Bill", 2`
+
+## Herramientas
+
+### Windows
+* Conexión a escritorio remoto. Herramienta nativa de Windows para conectar a otros sistemas Windows por escritorio remoto. Se puede invocar también por línea de comandos:
+
+```
+MSTSC /v:<servidor>[:puerto]
+```
+
+```
+MSTSC miconexion.rdp
+```
+
+### Linux
+* xfreerdp
+* rdesktop
