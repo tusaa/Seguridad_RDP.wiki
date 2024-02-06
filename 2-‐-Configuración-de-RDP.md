@@ -43,5 +43,5 @@ MSTSC miconexion.rdp
 ```
 
 ### Linux
-* xfreerdp
-* rdesktop
+* **xfreerdp**
+* **rdesktop**
