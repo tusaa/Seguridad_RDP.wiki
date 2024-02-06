@@ -26,3 +26,5 @@ net user Bill Passw0rd /add
 CMD: `net localgroup "Remote Desktop Users" Bill /add`
 
 Powershell: `Add-LocalGroupMember -Group "Remote Desktop Users" -Member Bill`
+
+WMI: `PATH WIN32_TSPermissionsSetting.TerminalName="RDP-TCP" call AddAccount "<dominio>\Bill", 2`
