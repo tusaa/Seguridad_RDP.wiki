@@ -32,7 +32,7 @@ WMI: `PATH WIN32_TSPermissionsSetting.TerminalName="RDP-TCP" call AddAccount "<d
 ## Herramientas
 
 ### Windows
-* Conexión a escritorio remoto. Herramienta nativa de Windows para conectar a otros sistemas Windows por escritorio remoto. Se puede invocar también por línea de comandos:
+* **Conexión a escritorio remoto**. Herramienta nativa de Windows para conectar a otros sistemas Windows por escritorio remoto. Se puede invocar también por línea de comandos:
 
 ```
 MSTSC /v:<servidor>[:puerto]
