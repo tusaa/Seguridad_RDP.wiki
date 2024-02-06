@@ -43,5 +43,6 @@ MSTSC miconexion.rdp
 ```
 
 ### Linux
-* **xfreerdp**
+* **xfreerdp**  `xfreerdp /v:$IP  /u:Administrator /cert:ignore`
+
 * **rdesktop**
