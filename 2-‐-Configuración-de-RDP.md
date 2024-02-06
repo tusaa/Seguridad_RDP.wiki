@@ -8,3 +8,9 @@
 * En el servidor el escritorio remoto debe estar habilitado.
 * Se debe disponer de un usuario que sea **Administrador** o miembro del grupo local "**Usuarios de escritorio remoto**".
 
+Todos estos pasos de pueden realizar por línea de comandos.
+
+### Habilitar escritorio remoto en un equipo
+
+`reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f
+`
