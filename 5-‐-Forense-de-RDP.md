@@ -23,7 +23,22 @@ https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/ev
 
 ## EVENT 4625: An account failed to log on (indicador de ataques de fuerza bruta)
 
-Similar al anterior, se registra este evento
+Similar al anterior, se registra este evento cuando un inicio de sesión ha fallado. Este evento es la manera más habitual de detectar ataques de fuerza bruta, revisando que aparecen una importante cantidad de eventos 4625 en un corto periodo de tiempo.
+
+## EVENT 140: FAILED AUTENTICATION EVENTS
+
+Una cuestión importante y que complica el análisis forense es que en los eventos 4625 no se registra la IP origen para las cuentas existentes. 
+
+![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/f6deb28b-e181-4046-b57a-3a879b6b8930)
+Imagen; Captura de pantalla de un evento 4625 que no contiene información de la IP de origen. Fuente; https://theclemvp.medium.com/detect-rdp-brute-force-attacks-on-windows-server-2012-with-azure-sentinel-part-1-5006df99a35f 
+
+Afortunadamente es posible encontrar la IP de origen en otros eventos, como el evento 140 del visor de eventos en el canal RemoteDesktopServices-RdpCoreTS/Operational
+
+![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/906e3658-dc56-4ab9-893a-18f1300b9337)
+Imagen; evento 140 de autenticación sin éxito con el dato de la IP de origen de la petición. Fuente; https://theclemvp.medium.com/detect-rdp-brute-force-attacks-on-windows-server-2012-with-azure-sentinel-part-1-5006df99a35f
+
+
+Más información; https://theclemvp.medium.com/detect-rdp-brute-force-attacks-on-windows-server-2012-with-azure-sentinel-part-1-5006df99a35f 
 
 
 ## Otros eventos
