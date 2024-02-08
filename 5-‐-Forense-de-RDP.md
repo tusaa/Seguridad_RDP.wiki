@@ -1,1 +1,18 @@
 # Forense de RDP
+
+## Eventos en el visor de eventos de Windows
+
+En el visor de eventos de Windows > Seguridad hay dos eventos relevantes en el uso de RDP;
+
+### EVENT 4624: An account was successfully logged on
+
+Se registra este evento cuando un usuario inicia sesión con éxito en un sistema. Con este ID se registran muchos inicios de sesión de distinto tipo, que se diferencian por el dato LOGON TYPE que se incluye en el mismo evento.
+
+Los tipos de inicios de sesión son los siguientes;
+
+![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/b3ab6733-d09d-4e9e-9561-9fedd2a597c7)
+Imagen: Valores posibles de LOGON TYPE para los eventos 4624. Fuente; https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4624
+
+
+Más información; https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4624 
+https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624
