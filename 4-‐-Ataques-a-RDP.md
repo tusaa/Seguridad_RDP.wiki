@@ -24,10 +24,18 @@ Imagen; Usuarios más utilizados en los ataques de fuerza bruta mediante RDP a l
 
 Artículo que muestra cómo realizar un ataque de fuerza bruta con la herramienta Lazy-RDP (no disponible) sobre un W2008 R2; [https://jaymonsecurity.com/ransomware-escritorio-remoto-rdp/](https://jaymonsecurity.com/ransomware-escritorio-remoto-rdp/)
 
+En este otro artículo se efectúa un ataque de diccionario usando _Hydra_; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
+
+![4](https://github.com/tusaa/Seguridad_RDP/assets/22240525/211f714e-2174-403f-8001-24c51482e8e4)
+Imagen; ejecución de un ataque de diccionario contra RDP usando Hydra. Fuente; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
+
+
 ## Bluekeep
 
 Guía de cómo utilizar Metasploit para abusar de la vulnerabilidad BlueKeep (de RDP) sobre una máquina W2008
-https://pentest-tools.com/blog/bluekeep-exploit-metasploit
+https://pentest-tools.com/blog/bluekeep-exploit-metasploit 
+
+Otra guía sobre explotación de Bluekeep; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp
 
 ## Cuando RDP facilita la extracción de credenciales de usuarios
 
