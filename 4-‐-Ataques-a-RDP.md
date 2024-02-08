@@ -2,8 +2,15 @@
 
 ## Estadísticas de ataques a RDP
 
+### Aumento de los ataques por fuerza bruta desde 2020, según Kaspersky
 
+En un artículo de Kasperksy del año 2020 analizan el considerable aumento de los ataques al servicio RDP, coincidiendo con la pandemia COVID-19. Según los datos recopilados, este es un problema global que afecta en general a todos los países
 ![rdp-stats-all](https://github.com/tusaa/Seguridad_RDP/assets/22240525/b9d04e92-6781-4127-894c-cd44062bab0c)
+Imagen; Incidencia del ataque _Bruteforce.Generic.RDP_ sobre algunos países entre los meses de febrero a abril de 2020. Fuente; https://securelist.com/remote-spring-the-rise-of-rdp-bruteforce-attacks/96820/ 
+
+También en la propia página de Kaspersky se puede encontrar un panel de control de información sobre la incidencia de cualquier ataque por países. En el caso concreto de España para el mes de enero de 2024 los **ataques por fuerza bruta a RDP representan el 75% de los ataques de red**.
+![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/74209ed8-a599-48a7-98f4-f448d6427dbf)
+Imagen: Top de los ataques de red más detectados en España. Fuente; https://statistics.securelist.com/country/spain/intrusion-detection-scan/month/ 
 
 ### Los usuarios más atacados según TRUNC
 
