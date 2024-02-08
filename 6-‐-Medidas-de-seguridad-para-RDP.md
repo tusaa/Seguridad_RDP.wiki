@@ -1,10 +1,19 @@
 # Medidas de seguridad para proteger RDP
 
-## Contra los ataques de diccionario o de fuerza bruta
+## Medidas específicas contra los ataques de diccionario o de fuerza bruta
 
 * Política de contraseñas robusta (con claves > 16 caracteres)
 * Uso de 2FA (segundo factor) para completar el proceso de autenticación.
 * Bloqueo de cuentas, al detectarse cierta cantidad de logins fallidos en una determinada cantidad de tiempo.
+
+## Medidas específicas contra los ataques _Man-in-the-middle_
+
+* Usar _Network Level Authentication_ (NLA)
+
+## Medidas contra las vulnerabilidades de RDP (Bluekeep)
+
+* Mantener los sistemas permanentemente actualizados
+* Deshabilitar RDP o cerrar el puerto 3389 si no se hace uso del servicio.
 
 ## "Medidas" por oscuridad
 
