@@ -20,7 +20,7 @@ Búsqueda de servidores con el servicio RDP a la escucha (en el puerto por defec
 ```
 nmap -A -Pn -p 3389 192.168.0.0/24
 ```
-Parámetros de nmap:
- -A = detección de sistema operativo y versión. 
- -Pn =No usar ping para comprobar si el equipo está vivo
- -p 3389  = consultar el puerto 3389
+Explicación de estos parámetros de nmap:
+ * -A = detección de sistema operativo y versión. 
+ * -Pn =No usar ping para comprobar si el equipo está vivo
+ * -p 3389  = consultar el puerto 3389
