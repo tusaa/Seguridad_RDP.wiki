@@ -37,7 +37,10 @@ https://pentest-tools.com/blog/bluekeep-exploit-metasploit
 
 Otra guía sobre explotación de Bluekeep; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp
 
-## Cuando RDP facilita la extracción de credenciales de usuarios
+## Extracción de credenciales (dumping)
+
+![12](https://github.com/tusaa/Seguridad_RDP/assets/22240525/444acd79-6222-4a54-9b44-3a85ba88e3ce)
+Imagen; extracción de credenciales con Minikatz. Fuente; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
 
 En este artículo de 2019 https://www.mdsec.co.uk/2019/11/rdpthief-extracting-clear-text-credentials-from-remote-desktop-clients/ se explica una técnica para extraer credenciales en texto plano de usuarios con una sesión de RDP abierta. Esto es útil para un atacante que ha conseguido comprometer a un usuario y sólo dispone de acceso a los tokens de sesión. Gracias a RDP podrá acceder a las credenciales en texto plano.
 
