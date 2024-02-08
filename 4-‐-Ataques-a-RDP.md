@@ -29,3 +29,5 @@ Artículo que muestra cómo realizar un ataque de fuerza bruta con la herramient
 ## Cuando RDP facilita la extracción de credenciales de usuarios
 
 En este artículo de 2019 https://www.mdsec.co.uk/2019/11/rdpthief-extracting-clear-text-credentials-from-remote-desktop-clients/ se explica una técnica para extraer credenciales en texto plano de usuarios con una sesión de RDP abierta. Esto es útil para un atacante que ha conseguido comprometer a un usuario y sólo dispone de acceso a los tokens de sesión. Gracias a RDP podrá acceder a las credenciales en texto plano.
+
+En este otro artículo se desarrollan diferentes técnicas de extracción de credenciales, algunas se basan en analizar los procesos en memoria relacionados con RDP, y otra técnica consiste en examinar _Credential Manager_ de Windows donde pueden estar las credenciales de las conexiones que ha guardado el usuario.
