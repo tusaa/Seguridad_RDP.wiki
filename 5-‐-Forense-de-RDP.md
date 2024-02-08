@@ -21,11 +21,11 @@ Imagen; Ejemplo de un evento 4624 de inicio de sesión de escritorio remoto. Fue
 Más información; https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4624 
 https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624
 
-## EVENT 4625: An account failed to log on (indicador de ataques de fuerza bruta)
+### EVENT 4625: An account failed to log on (indicador de ataques de fuerza bruta)
 
 Similar al anterior, se registra este evento cuando un inicio de sesión ha fallado. Este evento es la manera más habitual de detectar ataques de fuerza bruta, revisando que aparecen una importante cantidad de eventos 4625 en un corto periodo de tiempo.
 
-## EVENT 140: FAILED AUTENTICATION EVENTS
+### EVENT 140: FAILED AUTENTICATION EVENTS
 
 Una cuestión importante y que complica el análisis forense es que en los eventos 4625 no se registra la IP origen para las cuentas existentes. 
 
