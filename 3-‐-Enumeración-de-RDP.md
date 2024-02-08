@@ -24,3 +24,4 @@ Explicación de estos parámetros de nmap:
  * -A = detección de sistema operativo y versión. 
  * -Pn = No comprobar si el equipo está vivo mediante ping
  * -p 3389  = consultar el puerto 3389
+
