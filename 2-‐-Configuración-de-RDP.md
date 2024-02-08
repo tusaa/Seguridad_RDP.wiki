@@ -29,6 +29,14 @@ Powershell: `Add-LocalGroupMember -Group "Remote Desktop Users" -Member Bill`
 
 WMI: `PATH WIN32_TSPermissionsSetting.TerminalName="RDP-TCP" call AddAccount "<dominio>\Bill", 2`
 
+
+### Cambio del puerto por defecto
+
+Es una medida por oscuridad con eficacia limitada. Véase el apartado [Medidas de seguridad para RDP](6-‐-Medidas-de-seguridad-para-RDP) sobre el papel que juegan estas medidas.
+
+![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/ada3da3c-96b3-49fc-8404-cbd6a35c2bb6)
+Imagen; Instrucciones para cambiar el puerto por defecto de RDP. Fuente; https://cisomag.com/what-is-an-rdp-attack/
+
 ## Herramientas
 
 ### Windows
