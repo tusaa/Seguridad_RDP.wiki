@@ -26,6 +26,8 @@ Imagen; políticas de bloqueo de cuentas. Fuente; https://www.hackingarticles.in
 
 ## Medidas contra el volcado de credenciales y el robo de sesiones RDP
 
+* Reinicio periódico de los servidores para evitar el cacheo de credenciales RDP más tiempo del necesario.
+
 * Esta medida consiste en liberar sesiones RDP cuando han dejado de usarse o tienen un tiempo de inactividad.
 
 ![19](https://github.com/tusaa/Seguridad_RDP/assets/22240525/1166ec2a-f2e9-4bd5-a93b-309c7b0ffecd)
