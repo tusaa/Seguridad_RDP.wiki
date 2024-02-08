@@ -25,3 +25,7 @@ Imagen; Usuarios más utilizados en los ataques de fuerza bruta mediante RDP a l
 Artículo que muestra cómo realizar un ataque de fuerza bruta con la herramienta Lazy-RDP (no disponible) sobre un W2008 R2; [https://jaymonsecurity.com/ransomware-escritorio-remoto-rdp/](https://jaymonsecurity.com/ransomware-escritorio-remoto-rdp/)
 
 ## Bluekeep
+
+## Extracción de credenciales de usuarios que tienen una sesión abierta de RDP
+
+En este artículo de 2019 https://www.mdsec.co.uk/2019/11/rdpthief-extracting-clear-text-credentials-from-remote-desktop-clients/ se explica una técnica para extraer credenciales en texto plano de usuarios con una sesión abierta. Esto es útil para un atacante que ha conseguido comprometer a un usuario y sólo dispone de acceso a los tokens de sesión. Gracias a RDP podrá acceder a las credenciales en texto plano.
