@@ -51,6 +51,12 @@ Artículos de referencia;
 * Detalles del CVE y módulos de metasploit https://www.cvedetails.com/cve/CVE-2012-0002/ 
 
 
+## Ataques _Man-in-the-middle_
+
+En este artículo se muestra cómo usar SETH para llevar a cabo un ataque MitM https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
+
+Otra explicación sobre la misma técnica también la podemos encontrar aquí; https://pentestlab.blog/2018/04/24/lateral-movement-rdp/ 
+
 ## Extracción de credenciales (dumping)
 
 ![12](https://github.com/tusaa/Seguridad_RDP/assets/22240525/444acd79-6222-4a54-9b44-3a85ba88e3ce)
@@ -62,4 +68,6 @@ En este otro artículo se desarrollan diferentes técnicas de extracción de cre
 
 ## Robo de sesiones RDP
 
-Este ataque consiste en acceder a la sesión RDP de otro usuario desde otra sesión RDP controlada por un atacante en la misma máquina. Explicación; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/ 
+Este ataque consiste en acceder a la sesión RDP de otro usuario desde otra sesión RDP controlada por un atacante en la misma máquina. Explicación; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
+
+Otra explicación sobre esta técnica;  https://pentestlab.blog/2018/04/24/lateral-movement-rdp/ 
