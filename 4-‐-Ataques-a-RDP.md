@@ -26,6 +26,7 @@ Artículo que muestra cómo realizar un ataque de fuerza bruta con la herramient
 
 ## Bluekeep
 
+Guía de cómo utilizar Metasploit para abusar de la vulnerabilidad BlueKeep (de RDP) sobre una máquina W2008
 https://pentest-tools.com/blog/bluekeep-exploit-metasploit
 
 ## Cuando RDP facilita la extracción de credenciales de usuarios
