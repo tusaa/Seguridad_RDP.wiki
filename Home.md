@@ -4,7 +4,7 @@ RDP _(Remote Desktop Protocol)_ es un protocolo propietario de Microsoft que se 
 
 En esta wiki se recopila información y recursos sobre los ataques y las medidas de seguridad de RDP;
 
-1. **[LABORATORIOS](1-‐-Laboratorios-de-RDP)**. Configuración de laboratorios de _Vagrant _y otras máquinas virtuales disponibles en internet para realizar ataques y otras pruebas sobre RDP.
+1. **[LABORATORIOS](1-‐-Laboratorios-de-RDP)**. Laboratorios y máquinas virtuales disponibles en internet para realizar ataques y otras pruebas sobre RDP.
 
 1. **[CONFIGURACIÓN DE RDP](2-‐-Configuración-de-RDP)**. Cómo se habilita RDP y sus posibilidades de configuración.
 
