@@ -13,7 +13,7 @@ Los tipos de inicios de sesión son los siguientes;
 ![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/b3ab6733-d09d-4e9e-9561-9fedd2a597c7)
 Imagen: Valores posibles de LOGON TYPE para los eventos 4624. Fuente; https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4624
 
-Como se puede deducir de la tabla anterior, los inicios de sesión a través de escritorio remoto tienen de valor _Logon Type=10_
+Como se puede deducir de la tabla anterior, **los inicios de sesión a través de escritorio remoto** tienen de valor _Logon Type=10_
 
 Más información; https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4624 
 https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624
