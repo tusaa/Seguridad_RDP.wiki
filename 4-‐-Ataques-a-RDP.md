@@ -29,13 +29,27 @@ En este otro artículo se efectúa un ataque de diccionario usando _Hydra_; http
 ![4](https://github.com/tusaa/Seguridad_RDP/assets/22240525/211f714e-2174-403f-8001-24c51482e8e4)
 Imagen; ejecución de un ataque de diccionario contra RDP usando Hydra. Fuente; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
 
+## Vulnerabilidades propias del protocolo RDP
 
-## Bluekeep
+### Bluekeep
 
 Guía de cómo utilizar Metasploit para abusar de la vulnerabilidad BlueKeep (de RDP) sobre una máquina W2008
 https://pentest-tools.com/blog/bluekeep-exploit-metasploit 
 
 Otra guía sobre explotación de Bluekeep; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp
+
+Otro artículo con una demostración de Bluekeep; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/
+
+### MS12-020 (CVE-2012–0002)
+
+En 2012 apareció una vulnerabilidad en el protocolo RDP que permitía a un atacante remoto ejecutar código remoto o efectuar una denegación de servicio. Los sistemas afectados eran Windows XP, Windows Vista, windows 7 y Windows Server 2008.
+
+Artículos de referencia;
+* Visión general sobre MS12-020 https://medium.com/guayoyo/vulnerabilidades-%C3%A9picas-windows-rdp-cve-2012-0002-5e201471ec4d 
+* https://www.welivesecurity.com/la-es/2012/03/20/grave-vulnerabilidad-ms12-020-sistemas-microsoft/ 
+* Script de nmap para detectar sistemas vulnerables: https://nmap.org/nsedoc/scripts/rdp-vuln-ms12-020.html
+* Detalles del CVE y módulos de metasploit https://www.cvedetails.com/cve/CVE-2012-0002/ 
+
 
 ## Extracción de credenciales (dumping)
 
