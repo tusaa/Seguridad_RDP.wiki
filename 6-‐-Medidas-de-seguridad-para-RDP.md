@@ -12,12 +12,8 @@ Este tipo de medidas no aumenta el nivel de protección de un sistema, sólo lo 
 
 * Cambio del puerto por defecto 3389 para RDP.
 
-* Deshabilitar las cuentas por defecto con nombre "Administrator", "Administrador", "admin" y utilizar en su lugar otras cuentas de usuario.
+* Deshabilitar las cuentas por defecto con nombre "Administrator", "Administrador", "admin" y utilizar en su lugar otras cuentas de usuario. (Véase la sección [Estadísticas de ataques a RDP](4-‐-Ataques-a-RDP) )
 
-Según https://trunc.org/learning/brute-force-attacks-against-windows-remote-desktop el 75% de los ataques a RDP se efectuaron contra el usuario "Administrator" o "Administrador"
-
-![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/1f2900b5-bf9d-4f2e-8aad-ae77b81495ad)
-Imagen; Usuarios más utilizados en los ataques de fuerza bruta mediante RDP a los servidores de TRUNC. Fuente; https://trunc.org/learning/brute-force-attacks-against-windows-remote-desktop 
 
 ## No exponer el servicio RDP a internet
 
