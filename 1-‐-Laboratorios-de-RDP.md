@@ -5,3 +5,9 @@
 ### HackTheBox "Explosion"
 
 Guía sobre Maquina HTB "Explosion" (Very easy)  cuya resolución implica el ataque a RDP; https://kartibok.medium.com/hack-the-box-explosion-94dd4709054b
+
+## Laboratorios AttackDefense
+
+### Laboratorio "Windows: Insecure RDP Service"
+
+Laboratorio que consiste en explotar una máquina Windows vulnerable a través de RDP. Enlaces; Laboratorio; https://attackdefense.com/challengedetailsnoauth?cid=1957 Guía de resolución; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp
