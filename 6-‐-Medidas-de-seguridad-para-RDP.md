@@ -6,6 +6,9 @@
 * Uso de 2FA (segundo factor) para completar el proceso de autenticación.
 * Bloqueo de cuentas, al detectarse cierta cantidad de logins fallidos en una determinada cantidad de tiempo.
 
+![5](https://github.com/tusaa/Seguridad_RDP/assets/22240525/5294e06c-968f-4236-9ef4-1689df2db6ca)
+Imagen; políticas de bloqueo de cuentas. Fuente; https://www.hackingarticles.in/remote-desktop-penetration-testing-port-3389/ 
+
 ## Medidas específicas contra los ataques _Man-in-the-middle_
 
 * Usar _Network Level Authentication_ (NLA)
