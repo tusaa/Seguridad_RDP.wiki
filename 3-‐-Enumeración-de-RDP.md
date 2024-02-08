@@ -25,3 +25,19 @@ Explicación de estos parámetros de nmap:
  * -Pn = No comprobar si el equipo está vivo mediante ping
  * -p 3389  = consultar el puerto 3389
 
+## Detección de RDP en puertos no estándar
+
+En este artículo https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp se indica una de las posibles técnicas para encontrar el servicio RDP en puertos no estándar.
+
+Al lanzar nmap sobre la víctima no se encuentra abierto el puerto 3389, sin embargo, hay otro puerto abierto que nmap detecta con ssl;
+
+![spaces_lhjuckuLbvBn36EoFL7P_uploads_git-blob-dc738ba9f088aaa545c40c7ef80da8c5e8edcb75_image-20230314205710077](https://github.com/tusaa/Seguridad_RDP/assets/22240525/e5f17e19-9137-4b69-b88a-76ba0e48c60f)
+Imagen; resultado de la ejecución de nmap. Fuente; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp
+
+Se usa el módulo **rdp_scanner** de _Metasploit_ para averiguar si se trata del servicio RDP.
+
+![spaces_lhjuckuLbvBn36EoFL7P_uploads_git-blob-299e397b713cffcf14cf61fc56c44df60da972b4_image-20230314210003571](https://github.com/tusaa/Seguridad_RDP/assets/22240525/5d5905bb-6982-4d62-8bed-a802cd32bba9)
+Imagen; ejecución de Metasploit sobre la víctima. Fuente; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp 
+
+
+
