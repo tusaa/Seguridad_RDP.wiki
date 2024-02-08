@@ -32,7 +32,7 @@ Una cuestión importante y que complica el análisis forense es que en los event
 ![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/f6deb28b-e181-4046-b57a-3a879b6b8930)
 Imagen; Captura de pantalla de un evento 4625 que no contiene información de la IP de origen. Fuente; https://theclemvp.medium.com/detect-rdp-brute-force-attacks-on-windows-server-2012-with-azure-sentinel-part-1-5006df99a35f 
 
-Afortunadamente es posible encontrar la IP de origen en otros eventos, como el evento 140 del visor de eventos en el canal RemoteDesktopServices-RdpCoreTS/Operational
+Afortunadamente es posible encontrar la IP de origen en otros eventos, como el **evento 140** del visor de eventos en el canal _Aplications and Services Logs > Microsoft > Windows > RemoteDesktopServices-RdpCoreTS > Operational_
 
 ![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/906e3658-dc56-4ab9-893a-18f1300b9337)
 Imagen; evento 140 de autenticación sin éxito con el dato de la IP de origen de la petición. Fuente; https://theclemvp.medium.com/detect-rdp-brute-force-attacks-on-windows-server-2012-with-azure-sentinel-part-1-5006df99a35f
