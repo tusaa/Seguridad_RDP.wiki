@@ -15,6 +15,9 @@ Imagen: Valores posibles de LOGON TYPE para los eventos 4624. Fuente; https://ww
 
 Como se puede deducir de la tabla anterior, **los inicios de sesión a través de escritorio remoto** tienen de valor _Logon Type=10_
 
+![image](https://github.com/tusaa/Seguridad_RDP/assets/22240525/9f48b543-db46-423a-a049-9da9e085c867)
+Imagen; Ejemplo de un evento 4624 de inicio de sesión de escritorio remoto. Fuente; https://www.sans.org/blog/protecting-privileged-domain-accounts-restricted-admin-and-protected-users/ 
+
 Más información; https://www.ultimatewindowssecurity.com/securitylog/encyclopedia/event.aspx?eventid=4624 
 https://learn.microsoft.com/en-us/windows/security/threat-protection/auditing/event-4624
 
