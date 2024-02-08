@@ -8,9 +8,13 @@ Guía sobre Maquina HTB "Explosion" (Very easy)  cuya resolución implica el ata
 
 ## Laboratorios AttackDefense
 
-### Laboratorio "Windows: Insecure RDP Service"
+### Laboratorio "Windows: Insecure RDP Service" (Easy)
 
 Laboratorio que consiste en explotar una máquina Windows vulnerable a través de RDP. Enlaces; Laboratorio; https://attackdefense.com/challengedetailsnoauth?cid=1957 Guía de resolución; https://blog.syselement.com/ine/courses/ejpt/hostnetwork-penetration-testing/1-system-attack/windows-attacks/rdp
+
+### Laboratorio "Windows RDP: Dictionary Attack" (Easy)
+
+Laboratorio; https://attackdefense.com/challengedetailsnoauth?cid=1954
 
 ## Honeypots de RDP
 
