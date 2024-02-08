@@ -45,3 +45,4 @@ Más información; https://theclemvp.medium.com/detect-rdp-brute-force-attacks-o
 
 Los eventos más conocidos son el 4624 y el 4625, pero no siempre podremos disponer de ellos. Por ejemplo, si en un servidor la política de auditoría aplicada no registra estos eventos, o si el atacante ha tenido la precaución de borrarlos para dificultad la tarea forense. En estos casos conviene conocer que hay más eventos que pueden dar información sobre la actividad RDP. Se explican aquí; https://frsecure.com/blog/rdp-connection-event-logs/
 
+También en el curso de Let's Defend "Hunting for RDP Access" se habla del papel de los eventos 1149 y 261 para la detección de ataques de fuerza bruta. Fuente; https://app.letsdefend.io/training/lesson_detail/hunting-for-rdp-access 
